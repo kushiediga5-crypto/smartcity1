@@ -1,12 +1,16 @@
 # Smart City Project
 
 ## 📌 Description
-This project is about building a smart city system using technology to improve urban life.
+Smart Priority Complaint System
+Tagline: "Report Smart, Fix Faster
 
 ## 🚀 Features
-- Data management for smart city
-- Efficient resource usage
-- Scalable system design
+- Complaint submission (image + description + location)
+- Intelligent priority system (High, Medium, Low)
+- Dashboard with sorted complaints
+- Status tracking (Pending, In Progress, Resolved)
+- Use icons for each feature
+
 
 ## 📂 Files
 - smartcity.txt – contains project data
